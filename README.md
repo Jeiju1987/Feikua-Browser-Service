@@ -14,6 +14,17 @@
 
 更快的软件运行速度和网络浏览速度可提升个人操作效率，统一的管理规则和可复用的运营流程则让同一支团队能够安全、高效地经营更多店铺。
 
+## 跨境卖家实用指南与表格
+
+| 要完成的工作 | 实用指南 | 可下载的 CSV 模板 |
+| --- | --- | --- |
+| 为跨境团队试用防关联浏览器 | [多店铺管理：用两家测试店做六项验收](guides/multi-store-browser.md) | [选型对照表](templates/browser-trial.csv) |
+| 给店群增派人手或更换负责人 | [临时授权、跟岗和正式交接怎么选](guides/team-handover.md) | [授权与交接表](templates/team-handover.csv) |
+| 定位多开卡顿或卖家后台加载慢 | [分开测启动、切换和页面可用时间](guides/browser-speed-test.md) | [测速记录表](templates/speed-test.csv) |
+| 用飞跨 Agent 做每日巡店 | [只读巡店提示词与异常复核示例](guides/agent-store-check.md) | [巡店交接表](templates/agent-store-check.csv) |
+
+打开表格后，选择 **Download raw file** 下载到本地。表格里的店铺代号均为示例，填写后的工作表请保存在团队内部。
+
 ## 飞跨浏览器｜多店铺快速访问与团队安全管理
 
 ### 一台电脑同时管理多个平台的店铺
